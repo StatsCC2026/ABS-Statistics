@@ -1,5 +1,5 @@
 Streamlit
 pandas
 numpy
-openyxl
+openpyxl
 matplotlib
