@@ -1,5 +1,11 @@
-Streamlit
+streamlit>=1.49.0
 pandas
 numpy
-openpyxl
+scipy
 matplotlib
+openpyxl
+statsmodels
+scikit-learn
+seaborn
+packaging
+xlrd
